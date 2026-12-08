@@ -1,0 +1,13 @@
+# Local/source material — never publish
+/private/
+*.numbers
+*.mov
+
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor files
+.vscode/
+.idea/
